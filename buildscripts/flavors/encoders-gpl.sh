@@ -74,6 +74,8 @@ cpuflags=
 	--enable-runtime-cpudetect \
 	\
 	--enable-mbedtls \
+	--enable-libbrotli \
+	--enable-libzstd \
 	\
 	--enable-libdav1d \
 	\

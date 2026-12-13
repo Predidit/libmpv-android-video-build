@@ -25,6 +25,18 @@ if [ ! -d mbedtls ]; then
 fi
 verify_sha mbedtls $sha_mbedtls
 
+# brotli
+if [ ! -d brotli ]; then
+	git clone --depth 1 --branch v$v_brotli https://github.com/google/brotli.git brotli
+fi
+verify_sha brotli $sha_brotli
+
+# zstd
+if [ ! -d zstd ]; then
+	git clone --depth 1 --branch v$v_zstd https://github.com/facebook/zstd.git zstd
+fi
+verify_sha zstd $sha_zstd
+
 # dav1d
 if [ ! -d dav1d ]; then
 	git clone --depth 1 --branch $v_dav1d https://code.videolan.org/videolan/dav1d.git dav1d

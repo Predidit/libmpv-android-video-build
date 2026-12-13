@@ -70,6 +70,8 @@ sed -i -e 's/#define FFMPEG_CONFIGURATION.*/#define FFMPEG_CONFIGURATION ""/' ..
 	--enable-runtime-cpudetect \
 	\
 	--enable-mbedtls \
+	--enable-libbrotli \
+	--enable-libzstd \
 	\
 	--enable-libdav1d \
 	\

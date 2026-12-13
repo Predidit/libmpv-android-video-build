@@ -11,6 +11,8 @@ v_harfbuzz=14.6.0
 v_fribidi=1.0.17
 v_freetype=2-15-0
 v_mbedtls=3.6.7
+v_brotli=1.2.1
+v_zstd=1.5.7
 v_dav1d=1.5.4
 v_libxml2=2.15.4
 v_ffmpeg=24e860f6d3c4f2ebae65ed7649e2a8860d512879
@@ -27,6 +29,8 @@ v_gas_preprocessor=ac1836309c2e77023c228b7184485597286289d3
 
 ## Pinned commit SHAs for tag-based clones
 sha_mbedtls=068ff080b369adfac81509f9b57b2afabaf82dc5
+sha_brotli=db24a98aed38a16de78cc05ca15cdd8dc2a0d92d
+sha_zstd=f8745da6ff1ad1e7bab384bd1f9d742439278e99
 sha_dav1d=54706fc6bc0cdecab7e9593974a4039cc038fca7
 sha_libxml2=96498992efa48d52b0e8b83058bd88dbdaf153c1
 sha_libvpx=d6eb9696aa72473c1a11d34d928d35a3acc0c9a9
@@ -41,12 +45,14 @@ sha_lcms2=21c582a594fe5279f90c0b93437c398f93bf62b0
 # I would've used a dict but putting arrays in a dict is not a thing
 
 dep_mbedtls=()
+dep_brotli=()
+dep_zstd=()
 dep_dav1d=()
 dep_libvorbis=(libogg)
 if [ -n "$ENCODERS_GPL" ]; then
-	dep_ffmpeg=(mbedtls dav1d libxml2 libvorbis libvpx libx264)
+	dep_ffmpeg=(mbedtls brotli zstd dav1d libxml2 libvorbis libvpx libx264)
 else
-	dep_ffmpeg=(mbedtls dav1d libxml2)
+	dep_ffmpeg=(mbedtls brotli zstd dav1d libxml2)
 fi
 dep_freetype2=()
 dep_fribidi=()
